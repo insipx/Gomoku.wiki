@@ -6,7 +6,7 @@ Gomoku originated in Japan during the Heian period. The name "Gomoku" is from th
 
 So it's basically just Five-In-A-Row.
 
-The asgn6-client binary is tested on FreeBSD, Ubuntu, and Arch Linux. The Curses client will run on any system that has a working copy of Python will the curses library. Be aware of any serialization issues that may arise trying to communicate between different systems.
+The Curses client will run on any system that has a working copy of Python will the curses library. Be aware of any serialization issues that may arise trying to communicate between different systems.
 
 ## Building and Running
 ```
